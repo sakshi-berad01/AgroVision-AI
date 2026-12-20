@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroVision AI | Smart Plant Care</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">🌿 AgroVision <span>AI</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#detection">Detection</a>
+    </nav>
+
+    <select id="language" aria-label="Choose language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="mr">मराठी</option>
+    </select>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">🌱 SMART AGRICULTURE WITH AI</p>
+        <h1>Protect Your Crops.<br>
+            Grow a Better Future.</h1>
+
+        <p class="hero-text">
+            Discover smart agriculture with AgroVision AI.
+            Upload your tomato leaf image and explore plant
+            disease analysis and treatment guidance.
+        </p>
+
+        <a href="#detection" class="btn">Detect Plant Disease →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=900"
+             alt="Fresh tomato plants">
+    </div>
+</section>
+
+<section class="stats">
+    <div>
+        <h2>AI</h2>
+        <p>Smart Technology</p>
+    </div>
+    <div>
+        <h2>3</h2>
+        <p>Languages</p>
+    </div>
+    <div>
+        <h2>24/7</h2>
+        <p>Web Access</p>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <p class="tag">ABOUT OUR PROJECT</p>
+    <h2>Technology for Better Farming</h2>
+    <p>
+        AgroVision AI is a smart agriculture website concept
+        designed to help farmers explore tomato plant health.
+        It provides image upload, disease analysis demonstration
+        and useful plant care information.
+    </p>
+</section>
+
+<section class="features section" id="features">
+    <p class="tag">OUR FEATURES</p>
+    <h2>Why Choose AgroVision AI?</h2>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <span>🤖</span>
+            <h3>AI Technology</h3>
+            <p>Designed for intelligent plant disease analysis.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🍅</span>
+            <h3>Tomato Detection</h3>
+            <p>Upload tomato leaf images for analysis.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🌐</span>
+            <h3>Multi-language</h3>
+            <p>English, Hindi and Marathi support.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🌿</span>
+            <h3>Plant Care</h3>
+            <p>Explore useful plant care guidance.</p>
+        </div>
+    </div>
+</section>
+
+<section class="detection section" id="detection">
+    <p class="tag">SMART PLANT SCANNER</p>
+    <h2>Detect Tomato Plant Health</h2>
+    <p class="section-description">
+        Upload a clear image of a tomato leaf to get started.
+    </p>
+
+    <div class="scanner">
+        <label for="leafImage" class="upload-box">
+            <span class="upload-icon">📸</span>
+            <h3>Upload Tomato Leaf Image</h3>
+            <p>Click here to select an image</p>
+            <input type="file" id="leafImage"
+                   accept="image/*" hidden>
+        </label>
+
+        <img id="preview" alt="Selected tomato leaf preview"
+             class="preview">
+
+        <button id="analyzeBtn" class="btn" disabled>
+            Analyze Image
+        </button>
+
+        <p id="status" role="status"></p>
+
+        <div id="result" class="result" hidden>
+            <h3 id="resultTitle"></h3>
+            <p id="resultDescription"></p>
+            <p id="resultAdvice"></p>
+            <small>Demo result only — not a real AI prediction.</small>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h3>🌿 AgroVision AI</h3>
+    <p>Smart Agriculture | Better Farming | Better Future</p>
+    <p>© 2026 AgroVision AI. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
